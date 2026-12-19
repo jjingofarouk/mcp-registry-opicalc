@@ -1,0 +1,20 @@
+name: opicalc
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: medical
+  tags:
+    - healthcare
+    - clinical
+    - drug-reference
+    - remote
+about:
+  title: OpiCalc
+  description: Search structured clinical drug data, screen medication interactions, compute supported clinical calculators and search guidelines.
+  icon: https://www.opicalc.com/favicon.ico
+remote:
+  transport_type: streamable-http
+  url: https://mcp.opicalc.com/mcp
+oauth:
+  - provider: opicalc
